@@ -1,0 +1,13 @@
+[project]
+name = "santa-2025-christmas-tree-packing-challenge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "pyglet>=2.1.11",
+    "pymunk>=7.2.0",
+    "shapely>=2.1.2",
+]
